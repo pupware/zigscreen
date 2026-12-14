@@ -2,7 +2,7 @@
 A lightweight, cross-platform screenshot library for Zig
 
 ### Features
-- Windows 11, Linux X11, Linux Wayland and macOS
+- Windows, Linux X11, Linux Wayland and macOS
 - RGBA8 pixel access
 - PNG encoding
 - No third-party Zig dependencies
